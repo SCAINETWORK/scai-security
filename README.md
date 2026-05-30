@@ -30,4 +30,4 @@ Do not include seed phrases, private keys, API secrets, passwords, 2FA codes or 
 ## Official Links
 
 - Website: https://scainetwork.com
-- Main public repository: https://github.com/SCAI-NETWORK/Official-public-repository-for-SCAI-Social-AI-Network-documentation-roadmap-and-transparency-updates
+- Main public repository: https://github.com/SCAINETWORK/Official-public-repository-for-SCAI-Social-AI-Network-documentation-roadmap-and-transparency-updates
